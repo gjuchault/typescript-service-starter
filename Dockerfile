@@ -1,4 +1,4 @@
-FROM node:25.2.1-alpine
+FROM node:26.15.1-alpine
 
 HEALTHCHECK \
 	--interval=60s \
